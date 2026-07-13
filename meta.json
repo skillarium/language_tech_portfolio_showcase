@@ -1,0 +1,13 @@
+{
+  "num": 40,
+  "title": "Language Tech Portfolio Showcase",
+  "concept": "Portfolio checklist",
+  "summary": "Checklist + summary report for NLP projects 26-39.",
+  "kind": "portfolio",
+  "labels": [],
+  "demo_map": {},
+  "range": [
+    26,
+    39
+  ]
+}
